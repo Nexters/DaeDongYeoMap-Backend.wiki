@@ -106,3 +106,45 @@ mutation {
   }
 }
 ```
+
+## `Course`
+
+- 코스 생성
+```
+mutation {
+  createCourse(createCourseInput: {
+    stickers: ["60238405bc7cab131aa133b9","60238425bc7cab131aa133bb","60238440bc7cab131aa133bd"]
+    title: "광교 데이트"
+    is_share: false
+  }){
+    _id
+    title
+    is_share
+    stickers
+
+  }
+}
+```
+
+
+- 코스 이미지 받기
+```
+{
+  course(courseInput: {
+    courseId: "60238477bc7cab131aa133bf"
+    courseImageInput: {
+      theme: dark
+      width: 700
+      height: 700
+      
+    }
+    
+  }){
+    _id
+    stickers
+    title
+    is_share
+    courseImage
+  }
+}
+```
