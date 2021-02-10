@@ -110,6 +110,7 @@ mutation {
 ## `Course`
 
 - 코스 생성
+  - 스티커를 먼저 생성 한 뒤, 스티커들을 순서에 맞게 리스트에 넣어준다.
 ```
 mutation {
   createCourse(createCourseInput: {
