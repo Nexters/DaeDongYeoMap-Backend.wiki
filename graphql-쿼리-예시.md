@@ -60,45 +60,70 @@ mutation {
 
 ## spot
 
+- get all spots
 ```
 {
-  getAllSpots{
-    _id
-    place_id
-    place_name
-    stickers(populate:true) {
-      _id
-      is_used
-      spot(populate:false) {
-        _id
-      }
-    }
-  }
+spots{
+  place_name
+  category_name
+  category_group_code
+  category_group_name
+  phone
+  address_name
+  road_address_name
+  place_url
+  distance
+  x
+  y
 }
-
+}
 ```
 
+- get spots by keyword
 ```
 {
-  getSpotsByKeyword(keyword:"라면"){
-    _id
-    place_name
-    category_name
-    category_group_code
-    category_group_name
-    phone
-    address_name
-    road_address_name
-    place_url
-    distance
-    x
-    y
-    stickers(populate:true){
-     is_used 
-    }
-  }
+spots(searchSpotDto: {
+  keyword: "라면"
+}){
+  place_name
+  category_name
+  category_group_code
+  category_group_name
+  phone
+  address_name
+  road_address_name
+  place_url
+  distance
+  x
+  y
+}
 }
 ```
+
+- get spots by keyword and (x,y)
+```
+{
+spots(searchSpotDto: {
+  keyword: "상점"
+  x:127.069475150126
+  y:37.2965566367321
+}){
+  place_name
+  category_name
+  category_group_code
+  category_group_name
+  phone
+  address_name
+  road_address_name
+  place_url
+  distance
+  x
+  y
+}
+}
+```
+
+- spot 삭제
 ```
 mutation {
   removeSpot(id: "6001ee99ca1c83001503ffd9") {
