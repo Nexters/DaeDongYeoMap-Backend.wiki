@@ -24,6 +24,21 @@
 ```
 
 ## Sticker
+- 모든 스티커 확인
+```
+{
+ stickers {
+  _id
+  sticker_category
+  is_used
+  spot(populate:false){
+    _id
+  }
+}
+}
+```
+
+- 스티커 생성
 ```
 mutation {
   createSticker(createStickerInput: {
@@ -154,6 +169,12 @@ mutation {
 
 
 - **코스 이미지 url을 포함해서 정보 얻기**
+  - 만약 테스트를 해보고 싶다면
+    0. **place 검색** (place id 얻기)
+    1. **스티커 생성** (place id로 스티커 생성)
+    2. **모든 스티커 확인**을 통해 id 얻기
+    3. 코스 생성
+    4. 아래 쿼리를 통해 코스 확인
 ```
 {
   course(courseInput: {
