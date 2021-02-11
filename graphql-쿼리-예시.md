@@ -157,7 +157,7 @@ mutation {
 ```
 {
   course(courseInput: {
-    courseId: "60238c7be0868e2d9e7d2e3e"
+    courseId: "6023b7700d3e81506decd05e"
     courseImageInput: {
       theme: dark
       width: 700
@@ -169,6 +169,24 @@ mutation {
     title
     is_share
     courseImage
+  }
+}
+```
+
+- 위의 쿼리를 할경우 다음과 같은 response를 받게 됩니다.
+```json
+{
+  "data": {
+    "course": {
+      "_id": "6023b7700d3e81506decd05e",
+      "stickers": [
+        "6023b5033cf8244f7f830443",
+        "6023b51b3cf8244f7f830445"
+      ],
+      "title": "광교 데이트2",
+      "is_share": false,
+      "courseImage": "https://api.mapbox.com/styles/v1/mapbox/dark-v10/static/path-4%2Bff512f(mvsbFqfqfWtGnAWhC),url-https%3A%2F%2Fuser-images.githubusercontent.com%2F37536298%2F107210367-5ff44b80-6a47-11eb-926f-ba9952911e92.png(127.069363534097,37.2978289663421),url-https%3A%2F%2Fuser-images.githubusercontent.com%2F37536298%2F107210367-5ff44b80-6a47-11eb-926f-ba9952911e92.png(127.067817114706,37.2964386614798)/auto/700x700?access_token=pk.eyJ1IjoibWlua2oxOTkyIiwiYSI6ImNra3F6eGxscjBuNzcyb21yM2N4N2JvZTcifQ.pUWQ8GYaWJXB0oE10Ukq1Q"
+    }
   }
 }
 ```
