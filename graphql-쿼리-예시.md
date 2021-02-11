@@ -153,18 +153,16 @@ mutation {
 ```
 
 
-- 코스 이미지 받기
+- **코스 이미지 url을 포함해서 정보 얻기**
 ```
 {
   course(courseInput: {
-    courseId: "60238477bc7cab131aa133bf"
+    courseId: "60238c7be0868e2d9e7d2e3e"
     courseImageInput: {
       theme: dark
       width: 700
       height: 700
-      
     }
-    
   }){
     _id
     stickers
