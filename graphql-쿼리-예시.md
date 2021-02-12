@@ -1,26 +1,55 @@
 ## Place
 
+- 키워드(만) place 검색
 ```
 {
-  getPlacesByKeyword(filters: {
-    query: "제주도 라면"
-    
+  places(filters: {
+    query: "돼지",
+    x: 126.54587355630036,
+    y: 33.379777816446165
   }){
     id
-    place_name
-    category_name
-    category_group_code
-    category_group_name
-    phone
-    address_name
-    road_address_name
-    place_url
-    distance
-    x
-    y
+    
+place_name
+category_name
+category_group_code
+category_group_name
+phone
+address_name
+road_address_name
+place_url
+distance
+x
+y
+    
   }
 }
+```
 
+- x,y 기반 place 검색
+```
+{
+  places(filters: {
+    query: "돼지",
+    x: 126.54587355630036,
+    y: 33.379777816446165
+  }){
+    id
+    
+place_name
+category_name
+category_group_code
+category_group_name
+phone
+address_name
+road_address_name
+place_url
+distance
+x
+y
+    
+  }
+}
 ```
 
 ## Sticker
