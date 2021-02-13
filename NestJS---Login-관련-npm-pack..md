@@ -11,7 +11,7 @@ $ npm i passport @nestjs/passport passport-jwt jwks-rsa
 
 
 
-### Login with Google in Nest JS
+### Login with Google in NestJS
 
 ```bash
 $ npm install --save @nestjs/passport passport passport-google-oauth20 dotenv
