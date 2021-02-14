@@ -176,6 +176,38 @@ mutation {
 }
 ```
 
+- customspot 생성
+```
+mutation {
+  customSpot(createCustomSpotInput: {
+    place_name: "욕쟁이 할머니 손맛 붕어빵"
+    x: 127.0623627535741
+    y: 37.281262770914716
+    category_group_name: "음식점"
+  })
+  {
+    _id
+    place_name
+    place_id
+    category_name
+    category_group_code
+    category_group_name
+    phone
+    address_name
+    road_address_name
+    place_url
+    distance
+    x
+    y
+    is_custom
+    is_custom_share
+    stickers(populate: false){
+      _id
+    }
+  }
+}
+```
+
 ## `Course`
 
 - 코스 생성
