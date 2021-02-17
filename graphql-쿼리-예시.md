@@ -1,27 +1,35 @@
 ## Place
 
-- 키워드(만) place 검색
+- 키워드 place 검색
+  - page를 넣어주면 원하는 page의 데이터 반환합니다.
 ```
 {
   places(filters: {
     query: "돼지",
-    x: 126.54587355630036,
-    y: 33.379777816446165
-  }){
-    id
+    page: 28
+  })
+  {
+    pageInfo {
+      total_count
+      is_end
+      pageable_count
+      cur_page
+    }
     
-place_name
-category_name
-category_group_code
-category_group_name
-phone
-address_name
-road_address_name
-place_url
-distance
-x
-y
-    
+    places {
+      id    
+      place_name
+      category_name
+      category_group_code
+      category_group_name
+      phone
+      address_name
+      road_address_name
+      place_url
+      distance
+      x
+      y
+    }
   }
 }
 ```
@@ -31,24 +39,32 @@ y
 {
   places(filters: {
     query: "돼지",
+    page: 3
     x: 126.54587355630036,
     y: 33.379777816446165
   }){
-    id
-    
-place_name
-category_name
-category_group_code
-category_group_name
-phone
-address_name
-road_address_name
-place_url
-distance
-x
-y
-    
+  pageInfo {
+      total_count
+      is_end
+      pageable_count
+      cur_page
   }
+    
+  places {
+    id    
+    place_name
+    category_name
+    category_group_code
+    category_group_name
+    phone
+    address_name
+    road_address_name
+    place_url
+    distance
+    x
+    y
+  }    
+}
 }
 ```
 
