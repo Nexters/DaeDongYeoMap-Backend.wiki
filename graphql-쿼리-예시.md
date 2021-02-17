@@ -12,7 +12,7 @@
     pageInfo {
       total_count
       is_end
-      pageable_count
+      total_page_count
       cur_page
     }
     
@@ -46,7 +46,7 @@
   pageInfo {
       total_count
       is_end
-      pageable_count
+      total_page_count
       cur_page
   }
     
