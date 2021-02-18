@@ -6,31 +6,33 @@
 {
   places(filters: {
     query: "돼지",
-    page: 28
-  })
-  {
-    pageInfo {
+    page: 5
+    x: 126.54587355630036,
+    y: 33.379777816446165
+    size: 10
+  }){
+  pageInfo {
       total_count
       is_end
-      pageable_count
+      total_page_count
       cur_page
-    }
-    
-    places {
-      id    
-      place_name
-      category_name
-      category_group_code
-      category_group_name
-      phone
-      address_name
-      road_address_name
-      place_url
-      distance
-      x
-      y
-    }
   }
+    
+  places {
+    id    
+    place_name
+    category_name
+    category_group_code
+    category_group_name
+    phone
+    address_name
+    road_address_name
+    place_url
+    distance
+    x
+    y
+  }    
+}
 }
 ```
 
@@ -46,7 +48,7 @@
   pageInfo {
       total_count
       is_end
-      pageable_count
+      total_page_count
       cur_page
   }
     
